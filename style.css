@@ -1,0 +1,27 @@
+body{
+    background-color: wheat;
+    margin: 0px;
+}
+.main{
+    display: flex; 
+    justify-content: center; 
+    margin-top: 200px;
+}
+.box2{
+    background-color: antiquewhite;
+    height: 30rem;
+    width: 20rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    h1{margin-left: 10px;}
+    p{text-align: center;}
+    h2{margin-left: 10px;}
+    button{
+        background-color: beige;
+        border-radius: 5px;
+        margin-left: 100px;
+    }
+}
+img{
+    height: 30rem;
+    width: 30rem;
+}
